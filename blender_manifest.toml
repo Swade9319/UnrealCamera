@@ -1,0 +1,16 @@
+schema_version = "1.0.0"
+
+id = "unreal_camera"
+version = "1.4.0"
+name = "Unreal Camera"
+tagline = "Unreal Engine style fly navigation, flight HUD and beacons"
+maintainer = "Swade"
+type = "add-on"
+
+tags = ["3D View"]
+
+blender_version_min = "4.2.0"
+
+license = [
+  "SPDX:GPL-3.0-or-later",
+]
